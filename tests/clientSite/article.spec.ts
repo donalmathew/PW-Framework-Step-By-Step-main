@@ -13,7 +13,7 @@ test.describe('Verify Publish/Edit/Delete an Article', () => {
     });
 
     test(
-        'Verify Publish/Edit/Delete an Article',
+        'Verify Publish/Edit/Delete Article',
         { tag: '@Sanity' },
         async ({ navPage, articlePage, page }) => {
             await test.step('Verify Publish an Article', async () => {
